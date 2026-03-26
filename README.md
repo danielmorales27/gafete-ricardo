@@ -13,6 +13,9 @@ CSS
 Usage:
 Open the index.html file in your browser or access it through the linked QR code
 
+Live Demo:
+
+https://danielmorales27.github.io/gafete-ricardo/
 
 Español
 
@@ -30,6 +33,10 @@ CSS
 
 Uso:
 Abre el archivo index.html en tu navegador o accede mediante el codigo QR vinculado
+
+Acceso al sitio:
+
+https://danielmorales27.github.io/gafete-ricardo/
 
 
 Developed by / Desarrollado por: Daniel Morales
